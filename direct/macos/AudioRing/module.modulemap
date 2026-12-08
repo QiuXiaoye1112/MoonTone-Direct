@@ -1,0 +1,4 @@
+module AudioRing {
+    header "CaptureRing.h"
+    export *
+}

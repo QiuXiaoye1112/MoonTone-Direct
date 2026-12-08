@@ -5,12 +5,16 @@ import android.os.SystemClock
 import com.halo.moontone.log.MoonToneLog
 
 /** Keep AudioTrack scheduling slack separate from network jitter coverage. */
-class PlaybackBufferTuner(private val track: AudioTrack, private val sampleRate: Int) {
+class PlaybackBufferTuner(
+    private val track: AudioTrack,
+    private val sampleRate: Int,
+    private val prioritizeContinuity: Boolean = false
+) {
     private var checkedAt = SystemClock.elapsedRealtime()
     private var lastUnderruns = track.underrunCount
     private var lastStress = checkedAt
 
-    init { resize(30) }
+    init { resize(if (prioritizeContinuity) 60 else 30) }
 
     fun onWrite() {
         val now = SystemClock.elapsedRealtime()
@@ -20,7 +24,7 @@ class PlaybackBufferTuner(private val track: AudioTrack, private val sampleRate:
         if (underruns > lastUnderruns) {
             resize((currentMs + 10).coerceAtMost(120))
             lastStress = now
-        } else if (now - lastStress >= 5000 && currentMs > 20) {
+        } else if (!prioritizeContinuity && now - lastStress >= 5000 && currentMs > 20) {
             resize((currentMs - 5).coerceAtLeast(20))
         }
         lastUnderruns = underruns

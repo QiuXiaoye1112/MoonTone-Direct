@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>MoonToneAudio</string>
+    <key>CFBundleIdentifier</key><string>com.halo.moontone.virtualaudio</string>
+    <key>CFBundleName</key><string>MoonTone Audio</string>
+    <key>CFBundlePackageType</key><string>BNDL</string>
+    <key>CFBundleShortVersionString</key><string>0.5</string>
+    <key>CFBundleVersion</key><string>5</string>
+    <key>CFPlugInFactories</key>
+    <dict>
+        <key>8A13FAE1-EDC2-40DB-ACB6-13B61F27254A</key><string>MoonToneAudioFactory</string>
+    </dict>
+    <key>CFPlugInTypes</key>
+    <dict>
+        <key>443ABAB8-E7B3-491A-B985-BEB9187030DB</key>
+        <array><string>8A13FAE1-EDC2-40DB-ACB6-13B61F27254A</string></array>
+    </dict>
+    <key>sandboxSafe</key><true/>
+</dict>
+</plist>

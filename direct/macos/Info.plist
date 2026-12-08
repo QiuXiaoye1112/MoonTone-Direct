@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>com.halo.moontone.direct.sender</string>
+    <key>CFBundleExecutable</key><string>MoonToneDirect</string>
+    <key>CFBundleName</key><string>MoonTone Direct</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleShortVersionString</key><string>0.4.6</string>
+    <key>CFBundleVersion</key><string>10</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>NSAudioCaptureUsageDescription</key><string>Share this Mac's system audio with your MoonTone Direct receiver.</string>
+    <key>NSLocalNetworkUsageDescription</key><string>Find nearby MoonTone Direct audio groups and share audio on your local network.</string>
+    <key>LSMinimumSystemVersion</key><string>14.2</string>
+</dict>
+</plist>

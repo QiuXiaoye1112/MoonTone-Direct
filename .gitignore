@@ -1,8 +1,9 @@
 # Gradle
 .gradle/
+**/.gradle/
 .kotlin/
 build/
-*/build/
+**/build/
 local.properties
 
 # Android
@@ -12,10 +13,15 @@ local.properties
 *.jks
 captures/
 
-# Native
+# Native & .NET
 app/src/main/obj/
 app/.cxx/
 app/.externalNativeBuild/
+**/.cxx/
+**/bin/
+**/obj/
+**/.build/
+direct/windows/installer/out/
 
 # Python
 __pycache__/

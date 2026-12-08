@@ -1,0 +1,8 @@
+VB-CABLE is a VB-Audio Software virtual audio driver distributed as donationware.
+All contributions are welcome. Download, donate or purchase a license at:
+https://vb-audio.com/Cable/
+
+MoonTone ships the original VBCABLE_Driver_Pack46.zip unchanged. The original
+installer runs separately when the user selects Install VB-CABLE in MoonTone.
+See the upstream package for its own copyright and license notice:
+https://vb-audio.com/Services/licensing.htm
